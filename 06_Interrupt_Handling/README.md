@@ -18,3 +18,6 @@ SIM/RIM, and ISR design.
 | RST 7.5   | `003CH`        |
 
 ## SIM Byte Layout
+Bit: 7 6 5 4 3 2 1 0
+SOD SDE X RST5.5 M5.5 M6.5 M7.5 X
+(clear) (unmask if 1)
