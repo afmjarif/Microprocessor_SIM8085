@@ -1,9 +1,9 @@
 # Microprocessor, Microcontroller & Embedded Systems — Lab Repository
 
-> **Course:** Microprocessor, Microcontroller & Embedded Systems
-> **Instructor:** Iqbal Mahmood Sajid
-> **Department:** Computer Science & Engineering (CSE)
-> **University:** Manarat International University (MIU)
+>- **Course:** Microprocessor, Microcontroller & Embedded Systems
+>- **Instructor:** Iqbal Mahmood Sajid
+>- **Department:** Computer Science & Engineering (CSE)
+>- **University:** Manarat International University (MIU)
 
 This repository contains my solutions to the lab problems, assignments, and
 practice exercises for the **Microprocessor, Microcontroller & Embedded
@@ -47,20 +47,21 @@ This repository serves as:
 
 ## 📁 Repository Structure
 
+```
 Microprocessor_SIM8085/
 │
-├── README.md ← You are here
+├── README.md
 ├── LICENSE
 ├── .gitignore
-│
-├── 01_Basic_Arithmetic/ ← Addition, subtraction, multiplication, division
-├── 02_Logical_Operations/ ← AND, OR, XOR, NOT, shifts, rotates
-├── 03_Loop_Programs/ ← Counters, sum of series, factorial
-├── 04_Array_Memory_Operations/ ← Largest/smallest, sorting, searching
-├── 05_Subroutines/ ← CALL/RET, stack operations
-├── 06_Interrupt_Handling/ ← RST 5.5, 6.5, 7.5, SIM/RIM, ISRs
-├── 07_Code_Conversion/ ← BCD, HEX, ASCII conversions
-└── 08_Miscellaneous/ ← Delay loops, bit manipulation, etc.
+├── 01_Basic_Arithmetic/            ← Addition, subtraction, multiplication, division
+├── 02_Logical_Operations/          ← AND, OR, XOR, NOT, shifts, rotates
+├── 03_Loop_Programs/               ← Counters, sum of series, factorial
+├── 04_Array_Memory_Operations/     ← Largest/smallest, sorting, searching
+├── 05_Subroutines/                 ← CALL/RET, stack operations
+├── 06_Interrupt_Handling/          ← RST 5.5, 6.5, 7.5, SIM/RIM, ISRs
+├── 07_Code_Conversion/             ← BCD, HEX, ASCII conversions
+└── 08_Miscellaneous/               ← Delay loops, bit manipulation, etc.
+```
 ---
 
 ## 📖 Problem Index
@@ -117,14 +118,14 @@ Microprocessor_SIM8085/
 ---
 
 ## 👨‍🎓 Author
-
-**Name:** *[Your Name]*
-**Student ID:** *[Your ID]*
-**Section:** *[Your Section]*
-**Course:** Microprocessor, Microcontroller & Embedded Systems
-**Instructor:** Iqbal Mahmood Sir
-**Department:** CSE, Manarat International University (MIU)
-
+```
+Name: A F M Atik Bokhtiar Jarif
+Student ID: 2465CSE01164
+Course: Microprocessor, Microcontroller & Embedded Systems
+Instructor: Iqbal Mahmood Sajid
+Department: Computer Science And Engineering
+Manarat International University (MIU)
+```
 ---
 
 ## 🙏 Acknowledgements
